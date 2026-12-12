@@ -1,0 +1,34 @@
+{
+  "name": "astra-kit",
+  "version": "2026.4",
+  "description": "Помогает писать и улучшать промпты, сохранять обязательные требования и проверять правки на одинаковых примерах.",
+  "author": {
+    "name": "GodRayine",
+    "url": "https://github.com/GodRayine"
+  },
+  "homepage": "https://github.com/GodRayine/astra-kit",
+  "repository": "https://github.com/GodRayine/astra-kit",
+  "keywords": [
+    "prompting",
+    "prompts",
+    "astra",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Astra Kit",
+    "shortDescription": "Создание, разбор и сравнение промптов",
+    "longDescription": "Находит противоречия и лишние правила в промптах. Предлагает точечные правки и проверяемые критерии. Учитывает пять рекомендаций OpenAI для GPT-6.3 Astra.",
+    "developerName": "GodRayine",
+    "category": "Productivity",
+    "capabilities": [
+      "Write"
+    ],
+    "websiteURL": "https://github.com/GodRayine/astra-kit",
+    "defaultPrompt": [
+      "Улучши мой промпт и сохрани обязательный формат ответа.",
+      "Составь промпт для письма клиенту по внутренним заметкам.",
+      "Сравни две версии промпта и предложи примеры для проверки."
+    ]
+  }
+}

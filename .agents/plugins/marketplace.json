@@ -1,0 +1,20 @@
+{
+  "name": "astra-kit-marketplace",
+  "interface": {
+    "displayName": "Astra Kit"
+  },
+  "plugins": [
+    {
+      "name": "astra-kit",
+      "source": {
+        "source": "local",
+        "path": "./plugins/astra-kit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

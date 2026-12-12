@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra · Промпты"
+  short_description: "Составление, аудит и сравнение промптов"
+  default_prompt: "Используй $astra-prompt, чтобы улучшить мой промпт и сохранить формат ответа."
